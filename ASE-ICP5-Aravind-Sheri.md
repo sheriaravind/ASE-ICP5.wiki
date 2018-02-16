@@ -32,6 +32,9 @@ Application Screenshots:
 4. Launching the App in Android Emulator.
 ![Running the App](https://raw.githubusercontent.com/sheriaravind/ASE-ICP5/master/Documentation/Images/RunTheApp.PNG)
 
+5. Output showing the current Location.
+![Current Location](https://raw.githubusercontent.com/sheriaravind/ASE-ICP5/master/Documentation/Images/Current%20Location.PNG)
+
 
 
 
