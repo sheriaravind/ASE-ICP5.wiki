@@ -2,6 +2,10 @@ ASE ICP-5 Document.
 
 Name: Aravind Sheri, Class_Id - 36, Team - 10-2:
 
+Technical Partner:
+Name: Sharath Koppu, Class_ID - 13, Team - 10-2
+Wiki Document Link: https://github.com/sharathk91/ASE-ICP-Spring-2018/wiki/ICP-%235:-Google-Maps-API
+
 Problem Statement: Creating an Android Application for showing the users current location using Google Maps API.
 
 Source Code Link: https://github.com/sheriaravind/ASE-ICP5/tree/master/Source/SourceCode
