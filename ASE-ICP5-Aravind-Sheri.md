@@ -1,0 +1,39 @@
+ASE ICP-5 Document.
+
+Name: Aravind Sheri, Class_Id - 36, Team - 10-2:
+
+Problem Statement: Creating an Android Application for showing the users current location using Google Maps API.
+
+Steps for Creating the Application.
+
+1. Created a Android Project(Geo_Location) with Google Maps Activity in the project.
+2. Created a Google Maps API Key to use in the program.
+3. Added user permission tabs in the AndroidManifest.xml file so that we will be able to retrieve the users present location.
+4. Initiated Location Manager system Service to get the location service in the MapsActivity file.
+5. Using Location Manager we can get Network Provider so that we can get the latitude and Longitude of the current location using Network Provider.
+6. Using Network Provider we can get Latitude and Longitude for the current position.
+      latitude = location.getLatitude();
+      longitude = location.getLongitude();
+      LatLng latLng = new LatLng(latitude,longitude);
+7. Added the Latitude, Longitude object to the Camera Factory to get the view of the passed Latitude and Longitude.
+8. Run the app in the Android Emulator to get the current location.
+
+Application Screenshots:
+
+1. Google Maps API Key.
+![Google Maps API Keys](https://raw.githubusercontent.com/sheriaravind/ASE-ICP5/master/Documentation/Images/GoogleAPIKeys.PNG)
+
+2. 
+
+
+
+
+
+
+
+
+
+
+
+
+
